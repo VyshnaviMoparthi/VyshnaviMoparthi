@@ -4,7 +4,7 @@ GenAI Engineer with 5+ years in machine learning and generative AI. I build LLM 
 that are safe to put in front of real users: agents that call tools, RAG over company
 documents, and the guardrails, evaluation and monitoring around them.
 
-- 🔭 Currently building multi-agent services for supply chain at Blue Yonder
+- 🔭 Currently building multi-agent services for supply chain
 - 🧠 Before that: credit risk models, NLP document processing, MLflow and AWS deployment
 - 🎓 MS in Computer Science (AI and Data Science), Eastern Kentucky University
 - 📍 Dallas, Texas
