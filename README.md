@@ -4,7 +4,8 @@ GenAI engineer in Dallas with 5+ years in machine learning and generative AI. I 
 put in front of real users: agents that call tools, RAG over company documents, and the guardrails, evals and
 monitoring around them. At work I'm building multi-agent services for supply chain.
 
-**I'm open to GenAI and ML engineering roles.** The best way to reach me is
+**I'm open to GenAI and ML engineering roles.** Reach me at
+[moparthivyshnavi.work@gmail.com](mailto:moparthivyshnavi.work@gmail.com) or on
 [LinkedIn](https://www.linkedin.com/in/vyshnavi-moparthi-738b8a2bb).
 
 ### Featured: [ClaimPilot](https://github.com/VyshnaviMoparthi/claimpilot)
@@ -18,6 +19,8 @@ on 36, against 4 for a keyword baseline. The one it got wrong was paid with no h
 check that runs only before automatic approvals. The README lists what's still missing.
 
 LangGraph · Gemini · FastAPI · Postgres + pgvector · Docker · GitHub Actions
+
+<a href="https://github.com/VyshnaviMoparthi/claimpilot"><img src="https://github.com/VyshnaviMoparthi/claimpilot/raw/main/docs/demo.gif" alt="ClaimPilot adjuster dashboard: processing a claim, reviewing each agent's findings, approving, and the customer letter" width="720"></a>
 
 ### Other projects
 
