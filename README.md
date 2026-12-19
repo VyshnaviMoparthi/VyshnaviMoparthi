@@ -4,7 +4,7 @@ GenAI engineer in Dallas with 5+ years in machine learning and generative AI. I 
 put in front of real users: agents that call tools, RAG over company documents, and the guardrails, evals and
 monitoring around them. At work I'm building multi-agent services for supply chain.
 
-**I'm open to GenAI and ML engineering roles.** Reach me at
+**I'm open to AI/ML engineering roles.** Reach me at
 [moparthivyshnavi.work@gmail.com](mailto:moparthivyshnavi.work@gmail.com) or on
 [LinkedIn](https://www.linkedin.com/in/vyshnavi-moparthi-738b8a2bb).
 
