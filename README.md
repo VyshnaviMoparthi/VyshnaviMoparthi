@@ -39,13 +39,13 @@ when the rules aren't sure).
 
 ### Background
 
-Before GenAI, I did data engineering and ML. I built pipelines on AWS and Azure Databricks, worked with clinical data
-under HIPAA, and built credit risk models and NLP document processing with MLflow. I have an MS in Computer Science
-(AI and Data Science) from Eastern Kentucky University.
+Before GenAI, I worked in machine learning. I built credit risk models, NLP document processing with BERT, and
+real-time scoring on AWS, with MLflow for tracking. I have an MS in Computer Science (AI and Data Science) from Eastern
+Kentucky University.
 
 ### Tools
 
 **LLMs:** LangGraph, LangChain, Gemini, OpenAI, RAG, tool calling, embeddings, pgvector, ChromaDB, LangSmith, Langfuse<br>
 **Backend:** Python, FastAPI, Pydantic, Postgres, SQL, DuckDB<br>
-**ML and data:** MLflow, scikit-learn, Databricks, AWS (S3, Glue, Lambda, Redshift)<br>
+**ML and data:** MLflow, scikit-learn, AWS (S3, Glue, Lambda, Redshift)<br>
 **Platform:** Docker, GitHub Actions, AWS, Azure
