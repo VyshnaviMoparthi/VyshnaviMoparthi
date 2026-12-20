@@ -5,8 +5,9 @@ systems that real people use: agents that call tools, RAG over company documents
 keep them from doing the wrong thing. Right now, at work, that's multi-agent services for supply chain.
 
 **I'm looking for AI/ML engineering roles.** Email me at
-[moparthivyshnavi.work@gmail.com](mailto:moparthivyshnavi.work@gmail.com) or find me on
-[LinkedIn](https://www.linkedin.com/in/vyshnavi-moparthi-738b8a2bb).
+[moparthivyshnavi.work@gmail.com](mailto:moparthivyshnavi.work@gmail.com), find me on
+[LinkedIn](https://www.linkedin.com/in/vyshnavi-moparthi), or ask the AI on
+[my website](https://vyshnavi-moparthi.vercel.app) about my work.
 
 ### Featured: [ClaimPilot](https://github.com/VyshnaviMoparthi/claimpilot)
 
